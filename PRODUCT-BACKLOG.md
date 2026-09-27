@@ -1,0 +1,1 @@
+Por el momento, TrIAderma está en fase inicial de planteamiento, por lo que no se puede definir un product backlog claro. En los sprints próximos se completará este apartado con las ideas ya claras.
