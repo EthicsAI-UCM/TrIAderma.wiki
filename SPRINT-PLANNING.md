@@ -1,4 +1,5 @@
-*SPRINT 1*
+## SPRINT 1
+
 Para este primer sprint, tenemos marcados diversos objetivos:
 
 * Lluvia de ideas para elegir que proyecto queremos hacer: se barajarán distintas opciones de temática para este proyecto, necesitando la colaboración de todos para esta tarea.
