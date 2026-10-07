@@ -13,3 +13,19 @@ Para este primer sprint, tenemos marcados diversos objetivos:
 * Zhixian definirá la estructura organizativa y los perfiles involucrados en el proyecto en el apartado de Actores.
 
 _Todo esto puede verse también en el documento de reparto de tareas y en el GitHub Projects del repositorio_
+
+## SPRINT 2
+
+Para este sprint, marcamos los siguientes objetivos:
+
+* El sprint empezó preprando la contraparte al grupo 1 y la defensa de nuestro trabajo ante el grupo 3.
+
+* Daniel se encargará de crear el mockup y revisará y completará las especificaciones que se dieron en el sprint 1.
+
+* Marco se encargó de plantear jailbreaks para revisar la robustez de nuestro modelo y (falta una tarea a determinar).
+
+* Álvaro se encargó de reorganizar el GitHub y mantener la docuentación al día. Además, se encargo de (tarea) junto a Marco.
+
+* Carlos se encargó de investigar sobre los riesgos que podría suponer nuestra inteligencia artificial, además de preparar la presentación.
+
+* Zhixian se encargó de la revisión de las tareas y de la preparación de la presentación junto a Carlos.
