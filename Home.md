@@ -1,1 +1,1 @@
-Welcome to the TrIAderma wiki!
+Bienvenidos a la wiki de TrIAderma.
