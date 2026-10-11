@@ -22,9 +22,9 @@ Para este sprint, marcamos los siguientes objetivos:
 
 * Daniel se encargará de crear el mockup y revisará y completará las especificaciones que se dieron en el sprint 1.
 
-* Marco se encargó de plantear jailbreaks para revisar la robustez de nuestro modelo y (falta una tarea a determinar).
+* Marco se encargó de plantear jailbreaks para revisar la robustez de nuestro modelo y describir la adaptabilidad al usuario de nuestro modelo.
 
-* Álvaro se encargó de reorganizar el GitHub y mantener la docuentación al día. Además, se encargo de (tarea) junto a Marco.
+* Álvaro se encargó de reorganizar el GitHub y mantener la docuentación al día. Además, se encargo de describir la adaptabilidad junto a Marco.
 
 * Carlos se encargó de investigar sobre los riesgos que podría suponer nuestra inteligencia artificial, además de preparar la presentación.
 
