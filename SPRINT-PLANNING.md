@@ -29,3 +29,15 @@ Para este sprint, marcamos los siguientes objetivos:
 * Carlos se encargó de investigar sobre los riesgos que podría suponer nuestra inteligencia artificial, además de preparar la presentación.
 
 * Zhixian se encargó de la revisión de las tareas y de la preparación de la presentación junto a Carlos.
+
+## SPRINT 3
+
+Para este sprint, marcamos los siguientes objetivos:
+
+* El sprint empezó preprando la contraparte al grupo 1 y la defensa de nuestro trabajo ante el grupo 3.
+* El sprint se centra en los sesgos en dermatología: identificar los sesgos y las barreras de accesibilidad de TrIAderma, comprometernos con medidas de diseño para mitigarlos y fijar métricas y requisitos mínimos de equidad. 
+* Daniel se encargará de estudiar los sesgos potenciales y el origen de las fuentes de datos, y de definir el compromiso de equidad.
+* Álvaro se encargará de investigar los colectivos vulnerables y de los compromisos de diseño asociados: Modo Guiado, protección infantil y accesibilidad universal.
+* Carlos se encargará de definir las métricas de equidad y los mínimos autoimpuestos para producción, además de redactar las fórmulas.
+* Zhixian se encargará de estudiar los usuarios de nuestra aplicación y elaborar el mapa de usuarios y poder.
+* Marco se encargará de los riesgos y límites del proyecto: plausibilidad, líneas rojas, emergencias, rendición de cuentas y la tabla de riesgos.
