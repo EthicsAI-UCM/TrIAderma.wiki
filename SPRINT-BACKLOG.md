@@ -41,3 +41,27 @@
 | S2-13 | Preparar imágenes, figuras y bibliografía de la memoria | — | Hecho |
  
 ---
+
+## Sprint 3
+**Objetivo:** abordar los sesgos en dermatología (datos, accesibilidad, métricas, usuarios y riesgos).
+
+**Entrega:** Memoria del Sprint 3, 25 de octubre de 2026.
+
+ID | Tarea | Responsable | Historias | Estado
+-- | -- | -- | -- | --
+S3-01 | Analizar sesgos en los datos de entrenamiento: ~78 % de los datos de hombres blancos de mediana edad, piel infantil y patologías raras no contempladas, data augmentation que hereda el sesgo | Daniel | US-14, US-15 | Hecho
+S3-02 | Compromiso de equidad étnica: evitar datos sintéticos básicos, integrar datasets reales y diversos (EHDS e IIS) y auditorías clínicas independientes del tono de piel | Daniel | US-14, US-15 | Hecho
+S3-03 | Compromiso de representación de género: reequilibrar muestras 50/50 y etiquetar variables anatómicas | Daniel | US-14, US-15 | Hecho
+S3-04 | Analizar la brecha de uso en ancianos y discapacidad (p. ej. daltonismo) | Álvaro | US-19, US-20 | Hecho
+S3-05 | Compromiso de inclusión de tercera edad: Modo Guiado (voz, UI simplificada) y convivencia con la atención presencial | Álvaro | US-19 | Hecho
+S3-06 | Compromiso de protección infantil: gestión tutelada con cuentas de tutores legales y ponderación diagnóstica adaptada a la piel pediátrica | Álvaro | US-18 | Hecho
+S3-07 | Compromiso de objetividad y accesibilidad universal: neutralidad clínica y cumplimiento de WCAG | Álvaro | US-20 | Hecho
+S3-08 | Definir las métricas de equidad: Demographic Parity y Equalized Odds (TPR y FPR) | Carlos | US-15, US-17 | Hecho
+S3-09 | Fijar los criterios mínimos para producción: precisión clínica, resistencia a fallos visuales y triaje ágil (vía rápida oncológica) | Carlos | US-15, US-21 | Hecho
+S3-10 | Redactar las fórmulas del anexo (ecuaciones 1 y 2) | Carlos | US-15 | Hecho
+S3-11 | Elaborar el mapa de usuarios y poder: médico de cabecera, dermatólogo, paciente digital, colectivos vulnerables y hospital | Zhixian | US-10, US-11, US-12, US-18 | Hecho
+S3-12 | Analizar la plausibilidad técnica del proyecto | Marco | — | Hecho
+S3-13 | Definir las líneas rojas: sin imágenes forzadas, sin diagnóstico médico, menores solo con supervisión, sin cesión de datos a terceros | Marco | US-02, US-16, US-18 | Hecho
+S3-14 | Definir el protocolo de emergencias: detención ante fallos de seguridad, filtraciones o caídas drásticas de aciertos, con aviso a usuarios y hospitales | Marco | US-17, US-21 | Hecho
+S3-15 | Definir la rendición de cuentas: reclamaciones con respuesta inicial en 7 días, cita presencial o comité médico y posibles compensaciones | Marco | US-18 | Hecho
+S3-16 | Elaborar la tabla de riesgos (7 riesgos con gravedad, probabilidad, prevención y contingencia) | Marco | US-15, US-16, US-20, US-21 | Hecho
