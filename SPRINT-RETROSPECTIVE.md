@@ -13,3 +13,12 @@ Esto se puede ver en el github project asociado más claramente, junto a la dist
 Un punto que aún no hemos hecho es basar las tareas en historias de usuario, esto debido a que el product backlog se ha hecho este sprint.
 
 Ahora todo el equipo está bien enterado de las ideas del proyecto y así hemos trabajado de forma más ágil.
+
+## SPRINT 3
+ 
+El tema era monográfico, los sesgos en dermatología, y lo dividimos en cinco bloques, uno por persona: sesgos en los datos y compromiso de equidad (Daniel), colectivos vulnerables (Álvaro), métricas de equidad y mínimos autoimpuestos (Carlos), usuarios de la aplicación (Zhixian) y riesgos y límites del proyecto (Marco).
+ 
+Como puntos positivos, el sprint ha permitido retomar dos puntos que dejó abiertos el Sprint 2, el sesgo de piel y la barrera de uso para personas con pocos conocimientos tecnológicos, y convertirlos en compromisos de diseño concretos y en requisitos medibles. También hemos definido líneas rojas, un protocolo de emergencias y un sistema de rendición de cuentas, y hemos elaborado una tabla de riesgos con gravedad, probabilidad, prevención y contingencia.
+ 
+Como puntos a mejorar, debemos centrarnos en crear las tareas basándonos en las historias de usuario, no buscarles una tarea después.
+ 
